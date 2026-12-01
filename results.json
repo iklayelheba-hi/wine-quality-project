@@ -1,0 +1,193 @@
+{
+  "raw_rows": 1599,
+  "columns": 12,
+  "duplicates": 240,
+  "unique_rows": 1359,
+  "train_n": 1087,
+  "test_n": 272,
+  "seed": 42,
+  "selected_by_cv": "Random forest",
+  "quality_mean": 5.6360225140712945,
+  "quality_median": 6.0,
+  "raw_counts": {
+    "3": 10,
+    "4": 53,
+    "5": 681,
+    "6": 638,
+    "7": 199,
+    "8": 18
+  },
+  "clean_counts": {
+    "3": 10,
+    "4": 53,
+    "5": 577,
+    "6": 535,
+    "7": 167,
+    "8": 17
+  },
+  "correlations": {
+    "volatile acidity": -0.390557780264006,
+    "total sulfur dioxide": -0.1851002889265377,
+    "density": -0.17491922778336458,
+    "chlorides": -0.12890655993005293,
+    "pH": -0.05773139120538257,
+    "free sulfur dioxide": -0.05065605724427594,
+    "residual sugar": 0.013731637340065779,
+    "fixed acidity": 0.12405164911322257,
+    "citric acid": 0.22637251431804045,
+    "sulphates": 0.25139707906925995,
+    "alcohol": 0.47616632400113656
+  },
+  "dedup_correlations": {
+    "fixed acidity": 0.11902366561349675,
+    "volatile acidity": -0.39521368900984055,
+    "citric acid": 0.22805745919929937,
+    "residual sugar": 0.013640470048445423,
+    "chlorides": -0.13098841286642682,
+    "free sulfur dioxide": -0.050462766805025684,
+    "total sulfur dioxide": -0.17785536568029614,
+    "density": -0.1842516501190418,
+    "pH": -0.05524511495867274,
+    "sulphates": 0.24883513557788875,
+    "alcohol": 0.48034289800199215
+  },
+  "alcohol_means": {
+    "3": 9.955,
+    "4": 10.26509433962264,
+    "5": 9.899706314243758,
+    "6": 10.629519331243468,
+    "7": 11.465912897822445,
+    "8": 12.094444444444443
+  },
+  "va_means": {
+    "3": 0.8845000000000001,
+    "4": 0.6939622641509434,
+    "5": 0.5770411160058737,
+    "6": 0.49748432601880876,
+    "7": 0.40391959798994975,
+    "8": 0.42333333333333334
+  },
+  "models": [
+    {
+      "model": "Mean baseline",
+      "cv_mae": 0.6953945268303665,
+      "test_mae": 0.692065993830835,
+      "test_rmse": 0.8191269109653824,
+      "test_r2": -0.00020073787489161,
+      "parameters": {}
+    },
+    {
+      "model": "Linear regression",
+      "cv_mae": 0.5160497808171114,
+      "test_mae": 0.5065521838274142,
+      "test_rmse": 0.6523032004177938,
+      "test_r2": 0.3657159348204242,
+      "parameters": {}
+    },
+    {
+      "model": "Decision tree",
+      "cv_mae": 0.5361950542959454,
+      "test_mae": 0.5469233653725434,
+      "test_rmse": 0.7037590755377404,
+      "test_r2": 0.26170011758082734,
+      "parameters": {
+        "max_depth": 5,
+        "min_samples_leaf": 3
+      }
+    },
+    {
+      "model": "Random forest",
+      "cv_mae": 0.4898325277346469,
+      "test_mae": 0.486465070819823,
+      "test_rmse": 0.6319731872975983,
+      "test_r2": 0.4046366613907256,
+      "parameters": {
+        "max_features": 0.7,
+        "min_samples_leaf": 3
+      }
+    }
+  ],
+  "by_quality": [
+    {
+      "quality": 3,
+      "n_train": 8,
+      "n_test": 2,
+      "mean_prediction": 5.182642947330448,
+      "mae": 2.182642947330448
+    },
+    {
+      "quality": 4,
+      "n_train": 42,
+      "n_test": 11,
+      "mean_prediction": 5.054838930009385,
+      "mae": 1.0548389300093846
+    },
+    {
+      "quality": 5,
+      "n_train": 461,
+      "n_test": 116,
+      "mean_prediction": 5.362580556501195,
+      "mae": 0.37331257419473685
+    },
+    {
+      "quality": 6,
+      "n_train": 428,
+      "n_test": 107,
+      "mean_prediction": 5.777389082933132,
+      "mae": 0.41564216671026716
+    },
+    {
+      "quality": 7,
+      "n_train": 134,
+      "n_test": 33,
+      "mean_prediction": 6.273601675681221,
+      "mae": 0.7360145624577441
+    },
+    {
+      "quality": 8,
+      "n_train": 14,
+      "n_test": 3,
+      "mean_prediction": 6.572155289155291,
+      "mae": 1.427844710844709
+    }
+  ],
+  "feature_comparison": [
+    {
+      "features": "All 11 measurements",
+      "cv_mae": 0.5160497808171114,
+      "test_mae": 0.5065521838274142
+    },
+    {
+      "features": "Alcohol + volatile acidity",
+      "cv_mae": 0.5341429759608556,
+      "test_mae": 0.5214868056760363
+    }
+  ],
+  "duplicate_sensitivity": [
+    {
+      "training": "Unique training rows",
+      "n_train": 1087,
+      "test_mae": 0.5065521838274142
+    },
+    {
+      "training": "Training repeats retained",
+      "n_train": 1287,
+      "test_mae": 0.5064891025188674
+    }
+  ],
+  "dataset_sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "rf_minus_linear_mae_advantage": {
+    "point": 0.020087113007591247,
+    "bootstrap_95_percent_interval": [
+      -0.0042016587344132945,
+      0.043423038265557
+    ],
+    "resamples": 2000
+  }
+}

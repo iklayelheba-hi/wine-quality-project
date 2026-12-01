@@ -1,0 +1,3 @@
+Inputs,Training CV MAE,Test MAE
+All 11 measurements,0.5160497808171114,0.5065521838274142
+Alcohol + volatile acidity,0.5341429759608556,0.5214868056760363

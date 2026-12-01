@@ -1,0 +1,19 @@
+FINAL SUBMISSION CHECKLIST — HEBA IKHLAYEL
+
+Due: November 30, 2026, 11:59 PM (as shown in the course instructions).
+
+1. Review the final slides and report. Make sure you understand the new model results.
+2. Practice the speaking notes with a timer. Recording must be 15 minutes or longer
+   and below 25 minutes. Aim for 18–22 minutes. Notes are a guide, not a duration guarantee.
+3. Record the entire project presentation, then upload the recording and check that
+   your instructor/classmates can open the recording link.
+4. Extract Wine_Quality_Project.zip and upload its contents to a GitHub repository.
+   Copy the real repository URL. Follow the README if you need upload steps.
+5. Submit slides, the report, your recording link, GitHub link and supporting code
+   in the course's Final exam submission.
+6. Post the recording link in the final project discussion too.
+7. Ask/comment on at least one classmate project and respond to questions about
+   your own. Reviews/comments due December 3, 2026, 11:59 PM.
+
+IMPORTANT: The slides, report and code have been prepared. A recording and a live
+GitHub repository have not been created or submitted on your behalf.
